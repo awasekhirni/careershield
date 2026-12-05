@@ -1,0 +1,606 @@
+{
+  "title": "HOW TO WORK WITH DIFFERENT PEOPLE ON YOUR TEAM",
+  "source": "HR & IR Academy",
+  "metadata_schema_version": "2.0",
+  "personalities": [
+    {
+      "id": 1,
+      "type": "WHINER",
+      "archetype_category": "Challenging / Energy Drainer",
+      "description": "Whiners emphasize problems rather than explore possibilities. They blame and complain about unfairness, workloads or other people to avoid taking responsibility.",
+      "positive_traits": [
+        "Quick to spot potential bottlenecks or unfair processes",
+        "Vocalizes team frustrations that others might suppress"
+      ],
+      "challenging_traits": [
+        "Focuses exclusively on problems rather than solutions",
+        "Deflects personal accountability",
+        "Lowers overall team morale"
+      ],
+      "communication_style": "Passive-aggressive, defensive, complaint-driven",
+      "management_tip": "Acknowledge their concern briefly, then immediately pivot the conversation by asking, 'What solutions do you propose?'",
+      "potential_mbti_alignments": [
+        "INFP (unhealthy)",
+        "ISFP (unhealthy)",
+        "ISFJ (stressed)"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "FIXER",
+          "STRATEGIST"
+        ],
+        "clashes": [
+          "GO-GETTER",
+          "ENERGIZER",
+          "OPTIMIST"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time a project failed or became unfair due to circumstances outside your control. How did you respond?",
+        "red_flag_signal": "Blames management, peers, or tools entirely without mentioning a single action they took to adapt or solve the issue.",
+        "green_flag_signal": "Acknowledges the obstacle objectively and focuses on how they pivoted or escalated constructively."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Plays the victim to upper management, complains about lack of resources instead of advocating effectively, and publicly blames their own team when targets are missed.",
+        "managing_up_strategy": "Come to every 1-on-1 with pre-packaged solutions so they have nothing to vent about. Frame your updates around how your work shields them from upper-management scrutiny."
+      }
+    },
+    {
+      "id": 2,
+      "type": "MANIPULATOR",
+      "archetype_category": "Challenging / Toxic",
+      "description": "Manipulators use subtle persuasion tactics—often twisting facts or exaggerating details—to fool you. They're skilled at exploiting your emotions to get what they want.",
+      "positive_traits": [
+        "High social awareness and emotional intelligence",
+        "Persuasive and politically savvy"
+      ],
+      "challenging_traits": [
+        "Twists facts and exaggerates details",
+        "Exploits others' emotions for personal gain",
+        "Erodes psychological safety and trust"
+      ],
+      "communication_style": "Indirect, persuasive, emotionally charged, strategic",
+      "management_tip": "Document all agreements in writing, rely strictly on objective facts, and maintain firm professional boundaries.",
+      "potential_mbti_alignments": [
+        "ENTP (unhealthy)",
+        "ENFJ (unhealthy)",
+        "INTJ (unhealthy)"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "STRATEGIST (in external negotiations only)"
+        ],
+        "clashes": [
+          "PEOPLE PLEASER",
+          "OPTIMIST",
+          "SILENT ACHIEVER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Describe a situation where you had to persuade a skeptical stakeholder to change their mind. What tactics worked best?",
+        "red_flag_signal": "Brags about exploiting personal insecurities, withholding information, or pitting colleagues against one another.",
+        "green_flag_signal": "Emphasizes transparent data, mutual alignment, and active listening."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Uses guilt, moving goalposts, or triangulation (pitting direct reports against each other) to maintain control and take credit for wins.",
+        "managing_up_strategy": "Maintain a strict paper trail via follow-up emails after every verbal conversation. Keep interactions strictly professional, neutral, and data-backed without sharing personal vulnerabilities."
+      }
+    },
+    {
+      "id": 3,
+      "type": "PEOPLE PLEASER",
+      "archetype_category": "Supportive / Overextended",
+      "description": "People pleasers will go out of their way to make you happy because they seek approval and validation. Their desire to be liked and accepted can lead to burnout and feelings of resentment in the long run.",
+      "positive_traits": [
+        "Highly cooperative, empathetic, and accommodating",
+        "Fosters team harmony and avoids unnecessary conflict",
+        "Willing to help teammates in need"
+      ],
+      "challenging_traits": [
+        "Inability to say 'no' leads to severe burnout",
+        "Avoids giving honest, constructive feedback",
+        "May harbor hidden resentment over time"
+      ],
+      "communication_style": "Agreeable, warm, hesitant to disagree, validating",
+      "management_tip": "Monitor their workload closely, explicitly give them permission to push back, and reward honest feedback over mere agreement.",
+      "potential_mbti_alignments": [
+        "ESFJ",
+        "ISFJ",
+        "ENFJ",
+        "INFP"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "STRATEGIST",
+          "SILENT ACHIEVER"
+        ],
+        "clashes": [
+          "SLACKER",
+          "MANIPULATOR",
+          "KNOW-IT-ALL"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time you had to push back on an unrealistic deadline or say 'no' to a senior stakeholder.",
+        "red_flag_signal": "Admits they never say no and just worked 80-hour weeks to keep everyone happy.",
+        "green_flag_signal": "Explains how they negotiated trade-offs politely while protecting quality and boundaries."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Over-commits their team to impossible deadlines to please executives, avoids giving tough performance feedback, and struggles to make unpopular decisions.",
+        "managing_up_strategy": "Proactively help them prioritize by presenting trade-offs clearly ('If we take on X, Y will slip by two weeks—which do you prefer?'). Reassure them when you deliver realistic timelines."
+      }
+    },
+    {
+      "id": 4,
+      "type": "NAYSAYER",
+      "archetype_category": "Challenging / Skeptic",
+      "description": "Naysayers are quick to reject ideas and point out flaws without offering solutions or support. Their negativity can kill enthusiasm to take risks and move forward boldly.",
+      "positive_traits": [
+        "Strong risk assessment and critical thinking skills",
+        "Prevents the team from rushing into flawed plans"
+      ],
+      "challenging_traits": [
+        "Dismisses new ideas prematurely",
+        "Offers criticism without constructive alternatives",
+        "Stifles innovation and risk-taking"
+      ],
+      "communication_style": "Blunt, critical, skeptical, risk-averse",
+      "management_tip": "Harness their critical eye during the risk-analysis phase, and require them to pair every critique with a potential fix.",
+      "potential_mbti_alignments": [
+        "ISTJ",
+        "INTJ",
+        "ISTP"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "OPTIMIST",
+          "GO-GETTER"
+        ],
+        "clashes": [
+          "ENERGIZER",
+          "CHARMER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Think of a new initiative at a past job that you believed was flawed from the start. How did you handle it?",
+        "red_flag_signal": "Took pride in shooting the idea down publicly or saying 'I told you so' when it struggled.",
+        "green_flag_signal": "Raised specific risk concerns privately along with a proposed mitigation plan."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Reflexively shoots down team proposals in brainstorms, creating a culture of fear where employees stop bringing forward new ideas.",
+        "managing_up_strategy": "Pre-wire big ideas by asking for their risk assessment early ('Before I finalize this, what flaws do you see?'). Present ideas as small, low-risk pilot experiments."
+      }
+    },
+    {
+      "id": 5,
+      "type": "KNOW-IT-ALL",
+      "archetype_category": "Dominant / Expert",
+      "description": "Know-it-alls like to dominate conversations by sharing their knowledge and expertise. They don't like to be challenged because questioning them attacks their ego.",
+      "positive_traits": [
+        "Deep subject-matter expertise and thorough preparation",
+        "Confident decision-maker in their domain",
+        "Valuable resource for technical or complex questions"
+      ],
+      "challenging_traits": [
+        "Monopolizes meetings and dismisses others' input",
+        "Becomes defensive when questioned or corrected",
+        "Struggles with collaborative brainstorming"
+      ],
+      "communication_style": "Authoritative, lecturing, defensive when challenged",
+      "management_tip": "Validate their expertise publicly first, then frame alternative ideas as curious questions rather than direct challenges.",
+      "potential_mbti_alignments": [
+        "ENTJ",
+        "INTJ",
+        "ESTJ",
+        "INTP"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "SILENT ACHIEVER",
+          "GO-GETTER"
+        ],
+        "clashes": [
+          "KNOW-IT-ALL",
+          "CHARMER",
+          "NAYSAYER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time a junior teammate proved your initial assumption wrong. What happened?",
+        "red_flag_signal": "Struggles to recall an example or minimizes the other person's contribution.",
+        "green_flag_signal": "Openly credits the teammate and describes how they updated their approach."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Micromanages execution because they believe only they know the 'right' way, turning team meetings into one-way lectures.",
+        "managing_up_strategy": "Ask for their advice before pitching alternatives so they feel ownership. Frame your suggestions as building upon their established framework."
+      }
+    },
+    {
+      "id": 6,
+      "type": "SLACKER",
+      "archetype_category": "Challenging / Underperformer",
+      "description": "Slackers are great at dodging work and burdening others with extra tasks. They do the bare minimum and refuse to take accountability for not meeting expectations.",
+      "positive_traits": [
+        "Often finds shortcuts or ways to simplify overly complex tasks",
+        "Remains calm and unbothered under pressure"
+      ],
+      "challenging_traits": [
+        "Delegates their own responsibilities onto peers",
+        "Delivers bare-minimum quality",
+        "Avoids accountability for missed deadlines"
+      ],
+      "communication_style": "Evasive, casual, deflective",
+      "management_tip": "Set crystal-clear, measurable deliverables with strict deadlines and conduct frequent one-on-one progress checks.",
+      "potential_mbti_alignments": [
+        "INTP (unmotivated)",
+        "ISTP (unmotivated)",
+        "ESFP (unfocused)"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "STRATEGIST (for process automation)"
+        ],
+        "clashes": [
+          "PERFECTIONIST",
+          "GO-GETTER",
+          "PEOPLE PLEASER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Walk me through a project where you had minimal supervision. How did you structure your daily output?",
+        "red_flag_signal": "Gives vague 'we' answers and cannot point to concrete personal deliverables or metrics.",
+        "green_flag_signal": "Details self-imposed milestones, proactive check-ins, and measurable results."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Absentee manager who dumps their own strategic responsibilities onto senior reports while disappearing during crunch times.",
+        "managing_up_strategy": "Send concise weekly bullet summaries of decisions needed from them with a default action ('Unless I hear otherwise by Thursday, I will proceed with Option A')."
+      }
+    },
+    {
+      "id": 7,
+      "type": "CHARMER",
+      "archetype_category": "Social / Persuasive",
+      "description": "Charmers can light up a room with their warmth and aura. Their charisma can make you feel special even when they manipulate you with empty promises and statements that lack substance.",
+      "positive_traits": [
+        "Builds instant rapport with clients and stakeholders",
+        "Elevates the social energy of the room",
+        "Skilled at networking and relationship building"
+      ],
+      "challenging_traits": [
+        "Over-promises and under-delivers",
+        "Relies on charisma rather than substantive work",
+        "Can be superficially manipulative"
+      ],
+      "communication_style": "Charismatic, expressive, flattering, persuasive",
+      "management_tip": "Look past the charm to evaluate concrete output, and follow up verbal commitments with written action items.",
+      "potential_mbti_alignments": [
+        "ENFP",
+        "ESFP",
+        "ENTP",
+        "ENFJ"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "SILENT ACHIEVER",
+          "PERFECTIONIST"
+        ],
+        "clashes": [
+          "NAYSAYER",
+          "KNOW-IT-ALL"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Give me a specific, data-backed example of a project you delivered end-to-end without relying on a team to carry the execution.",
+        "red_flag_signal": "Uses heavy buzzwords, flattery, and storytelling while dodging specific metrics or personal execution details.",
+        "green_flag_signal": "Backs up strong interpersonal warmth with concrete KPIs and hands-on execution."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Makes grand, inspiring promises in all-hands meetings and praises everyone warmly, but fails to follow through on promotions, budgets, or operational blockers.",
+        "managing_up_strategy": "Enjoy the rapport, but convert every verbal promise into a written recap email with clear dates and owners so commitments cannot quietly vanish."
+      }
+    },
+    {
+      "id": 8,
+      "type": "PERFECTIONIST",
+      "archetype_category": "Detail-Oriented / Methodical",
+      "description": "Perfectionists have extremely high standards and can often get stuck in endless refinements or critiques that can delay projects and slow down progress.",
+      "positive_traits": [
+        "Produces exceptionally high-quality, error-free work",
+        "Strong attention to detail and aesthetic or technical precision",
+        "Raises the overall quality bar for the team"
+      ],
+      "challenging_traits": [
+        "Struggles with perfectionism-induced procrastination",
+        "Misses deadlines due to endless tweaking",
+        "Can be overly critical of teammates' work"
+      ],
+      "communication_style": "Precise, analytical, detail-focused, critical",
+      "management_tip": "Define clear 'done is better than perfect' criteria early on and set hard cut-off times for revisions.",
+      "potential_mbti_alignments": [
+        "ISTJ",
+        "INTJ",
+        "INFJ",
+        "ISFJ"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "GO-GETTER",
+          "CHARMER"
+        ],
+        "clashes": [
+          "SLACKER",
+          "ENERGIZER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time you had to ship a project at 80% readiness to hit a critical deadline. How did you decide what to cut?",
+        "red_flag_signal": "States they would never ship anything less than 100% polished, even if it meant missing a business-critical launch.",
+        "green_flag_signal": "Demonstrates clear prioritization between must-have quality standards and nice-to-have polish."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Bottlenecks team velocity by rewriting every document, nitpicking minor formatting, and shifting quality standards at the eleventh hour.",
+        "managing_up_strategy": "Align explicitly on 'Definition of Done' and quality tiers before starting work, and share early rough drafts to catch preferences before investing heavy effort."
+      }
+    },
+    {
+      "id": 9,
+      "type": "GO-GETTER",
+      "archetype_category": "Action-Oriented / Driver",
+      "description": "Go-getters are highly action oriented and like to get things done. They're often pulled in to get projects back on track, but their desire to move fast can make them overlook details or skip important steps.",
+      "positive_traits": [
+        "High execution speed and relentless drive",
+        "Thrives in fast-paced environments and rescues stalled projects",
+        "Proactive and self-motivated"
+      ],
+      "challenging_traits": [
+        "Overlooks critical details or compliance steps",
+        "May steamroll slower, more methodical teammates",
+        "Prone to rushing into execution without a full plan"
+      ],
+      "communication_style": "Direct, fast-paced, results-oriented, concise",
+      "management_tip": "Pair them with a detail-oriented partner (like a Perfectionist or Strategist) to review quality before final delivery.",
+      "potential_mbti_alignments": [
+        "ESTP",
+        "ENTJ",
+        "ESTJ"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "PERFECTIONIST",
+          "STRATEGIST"
+        ],
+        "clashes": [
+          "WHINER",
+          "SLACKER",
+          "STRATEGIST (if unaligned on pacing)"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time moving too fast caused an unintended mistake or team friction. What did you learn?",
+        "red_flag_signal": "Dismisses process, compliance, or teammates' concerns as 'red tape' that slows them down.",
+        "green_flag_signal": "Values speed while actively building lightweight checklists or peer reviews to prevent blind spots."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Drives relentless urgency, changes priorities mid-sprint without warning, and unintentionally burns out methodical team members.",
+        "managing_up_strategy": "Lead with the bottom line first (BLUF), keep updates brief and metric-focused, and flag critical risks in terms of how they threaten speed or delivery."
+      }
+    },
+    {
+      "id": 10,
+      "type": "FIXER",
+      "archetype_category": "Action-Oriented / Rescuer",
+      "description": "Fixers dive in with confidence into crisis situations or messy problems. Their behavior can often promote dependency instead of empowerment.",
+      "positive_traits": [
+        "Calm, confident, and decisive during emergencies",
+        "Resourceful and quick to troubleshoot messy problems",
+        "Reliable safety net when things go wrong"
+      ],
+      "challenging_traits": [
+        "Creates team dependency by solving everything themselves",
+        "Prevents junior members from learning through struggle",
+        "Can become a bottleneck for problem resolution"
+      ],
+      "communication_style": "Reassuring, directive, pragmatic, solution-focused",
+      "management_tip": "Encourage them to transition from 'doing' to 'coaching' by guiding teammates to solve their own issues.",
+      "potential_mbti_alignments": [
+        "ISTP",
+        "ESTP",
+        "ESTJ",
+        "ENFJ"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "WHINER",
+          "OPTIMIST"
+        ],
+        "clashes": [
+          "KNOW-IT-ALL",
+          "PERFECTIONIST"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Describe a recurring crisis on your team. How did you solve it permanently rather than just putting out the fire yourself?",
+        "red_flag_signal": "Enjoys being the indispensable hero who single-handedly rescues projects at midnight.",
+        "green_flag_signal": "Focuses on documenting runbooks, training peers, and eliminating root causes."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Jumps into individual contributor work whenever trouble hits, robbing direct reports of ownership and stalling their career growth.",
+        "managing_up_strategy": "When bringing them a problem, immediately state: 'I have a proposed fix—I just need your quick sanity check rather than you having to jump in.'"
+      }
+    },
+    {
+      "id": 11,
+      "type": "OPTIMIST",
+      "archetype_category": "Visionary / Morale Booster",
+      "description": "An optimist's sunny outlook can lift team spirits by showing possibilities where others see obstacles. They need to balance optimism with facts though, because ignoring reality can often be disastrous.",
+      "positive_traits": [
+        "Maintains high morale during difficult periods",
+        "Reframes obstacles into creative opportunities",
+        "Inspires hope and forward momentum"
+      ],
+      "challenging_traits": [
+        "Can suffer from toxic positivity or denial of real risks",
+        "Underestimates timelines, budgets, or technical hurdles",
+        "May overlook objective data that contradicts their vision"
+      ],
+      "communication_style": "Upbeat, encouraging, big-picture, enthusiastic",
+      "management_tip": "Value their morale-boosting energy while pairing them with realistic planners to ground ideas in hard data.",
+      "potential_mbti_alignments": [
+        "ENFP",
+        "ESFP",
+        "ESFJ"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "NAYSAYER",
+          "STRATEGIST",
+          "FIXER"
+        ],
+        "clashes": [
+          "WHINER",
+          "MANIPULATOR"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time a project you were excited about hit severe, unexpected data or budget constraints. How did you adjust?",
+        "red_flag_signal": "Insists everything worked out fine through sheer positive attitude without acknowledging real trade-offs.",
+        "green_flag_signal": "Maintained team morale while transparently adjusting scope and timelines based on facts."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Sets wildly optimistic timelines, glosses over team burnout with motivational speeches, and avoids acknowledging failing metrics until it is too late.",
+        "managing_up_strategy": "Match their positive energy first ('I love the vision for Q3'), then anchor the conversation in concrete resource math ('To hit that safely, here are the two options')."
+      }
+    },
+    {
+      "id": 12,
+      "type": "ENERGIZER",
+      "archetype_category": "Social / Catalyst",
+      "description": "Energizers bring infectious enthusiasm that gets projects moving and teams engaged. Their energy if not channeled properly can make team members feel exhausted and burnt out.",
+      "positive_traits": [
+        "Sparks high engagement and momentum at project kickoffs",
+        "Motivates reluctant or sluggish team members",
+        "Creates an exciting, dynamic workplace culture"
+      ],
+      "challenging_traits": [
+        "Can overwhelm introverted or methodical colleagues",
+        "May create unsustainable pacing that leads to team burnout",
+        "Sometimes scatters focus across too many initiatives"
+      ],
+      "communication_style": "Animated, passionate, fast-talking, inspiring",
+      "management_tip": "Direct their high energy toward brainstorming sessions, launches, and client pitches while building in quiet focus time for the team.",
+      "potential_mbti_alignments": [
+        "ENFP",
+        "ENTP",
+        "ESFP"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "SILENT ACHIEVER",
+          "STRATEGIST"
+        ],
+        "clashes": [
+          "PERFECTIONIST",
+          "NAYSAYER",
+          "WHINER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "How do you adapt your working style when collaborating with quieter, highly methodical teammates?",
+        "red_flag_signal": "Views quieter colleagues as unengaged or slow and tries to force everyone to match their pace.",
+        "green_flag_signal": "Gives space for asynchronous reflection and channels enthusiasm without steamrolling."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Creates constant 'shiny object' whiplash, schedules excessive high-energy brainstorms, and leaves introverted reports exhausted and unfocused.",
+        "managing_up_strategy": "Help them channel their ideas into a prioritized backlog, and proactively protect deep-work blocks on your calendar to execute their vision."
+      }
+    },
+    {
+      "id": 13,
+      "type": "STRATEGIST",
+      "archetype_category": "Analytical / Planner",
+      "description": "Strategists are great at mapping out plans and providing clarity on how different pieces fit together. But they can also get stuck in analysis paralysis and fail to act when it's needed the most.",
+      "positive_traits": [
+        "Exceptional long-term vision and systems thinking",
+        "Brings structure and clarity to complex, ambiguous goals",
+        "Anticipates downstream consequences before they happen"
+      ],
+      "challenging_traits": [
+        "Prone to overthinking and analysis paralysis",
+        "Slow to pivot or take immediate action in fast-changing scenarios",
+        "May get frustrated by spontaneous, unplanned changes"
+      ],
+      "communication_style": "Structured, logical, conceptual, methodical",
+      "management_tip": "Give them time to build the roadmap, then enforce clear 'decision deadlines' to move them from planning into execution.",
+      "potential_mbti_alignments": [
+        "INTJ",
+        "ENTJ",
+        "INTP",
+        "INFJ"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "GO-GETTER",
+          "ENERGIZER",
+          "OPTIMIST"
+        ],
+        "clashes": [
+          "SLACKER",
+          "GO-GETTER (if unaligned on planning)"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "Tell me about a time you had to make an important strategic decision with only 60% of the data you wanted.",
+        "red_flag_signal": "Admits to delaying decisions indefinitely until every variable was modeled.",
+        "green_flag_signal": "Explains how they identified reversible vs. irreversible decisions and acted decisively."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Traps the team in endless planning decks and theoretical debates while competitors or market shifts pass them by.",
+        "managing_up_strategy": "Present recommendations structured logically with clear frameworks, and propose low-cost, reversible pilot tests to help them pull the trigger."
+      }
+    },
+    {
+      "id": 14,
+      "type": "SILENT ACHIEVER",
+      "archetype_category": "Steady / Backbone",
+      "description": "Silent achievers contribute significantly while working behind the scenes because they're not interested in self-promotion. But not putting in the effort to bring visibility to their work can mean their efforts go unrecognized.",
+      "positive_traits": [
+        "Delivers consistent, high-value output without drama or ego",
+        "Deeply focused, self-sufficient, and dependable",
+        "Stabilizes the team through steady execution"
+      ],
+      "challenging_traits": [
+        "Frequently overlooked for promotions and leadership roles",
+        "May feel undervalued if managers aren't paying close attention",
+        "Hesitant to speak up in loud group settings"
+      ],
+      "communication_style": "Reserved, concise, thoughtful, understated",
+      "management_tip": "Actively spotlight their wins in public forums and create low-pressure ways for them to share updates.",
+      "potential_mbti_alignments": [
+        "ISTJ",
+        "ISFJ",
+        "INTP",
+        "ISTP"
+      ],
+      "pairing_matrix": {
+        "complements": [
+          "CHARMER",
+          "ENERGIZER",
+          "KNOW-IT-ALL"
+        ],
+        "clashes": [
+          "MANIPULATOR",
+          "SLACKER"
+        ]
+      },
+      "interview_diagnostic": {
+        "question": "What is a major behind-the-scenes contribution you made recently that didn't get the spotlight it deserved?",
+        "red_flag_signal": "Cannot articulate the business impact of their work even when prompted directly.",
+        "green_flag_signal": "Quietly but clearly explains high-impact operational improvements they built."
+      },
+      "leadership_profile": {
+        "manifestation_as_leader": "Leads by quiet example and protects the team from drama, but may fail to advocate loudly enough for team headcount, raises, or executive visibility.",
+        "managing_up_strategy": "Equip them with concise, metric-rich impact summaries so they can easily showcase your team's wins to senior leadership without feeling boastful."
+      }
+    }
+  ]
+}
