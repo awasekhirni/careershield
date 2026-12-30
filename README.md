@@ -2,6 +2,7 @@
 #Copyright 2026 Beta ORI Inc. All Rights Reserved.
 # Author Awase Khirni Syed 
 
+https://narcissistsplaybook.uscreen.io/
 
 nice humor https://www.youtube.com/shorts/HTfTQte-0HE
 
